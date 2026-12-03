@@ -1,0 +1,109 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+overrides:
+  '@meitheal/contracts': file:./.platform/packs/meitheal-contracts-0.0.0.tgz
+  '@meitheal/guest': file:./.platform/packs/meitheal-guest-0.0.0.tgz
+  '@meitheal/manifest': file:./.platform/packs/meitheal-manifest-0.0.0.tgz
+  '@meitheal/policy': file:./.platform/packs/meitheal-policy-0.0.0.tgz
+  '@meitheal/schema': file:./.platform/packs/meitheal-schema-0.0.0.tgz
+  '@meitheal/sdk': file:./.platform/packs/meitheal-sdk-0.0.0.tgz
+  '@meitheal/ui': file:./.platform/packs/meitheal-ui-0.0.0.tgz
+  '@meitheal/ui-protocol': file:./.platform/packs/meitheal-ui-protocol-0.0.0.tgz
+  '@meitheal/workflows': file:./.platform/packs/meitheal-workflows-0.0.0.tgz
+
+importers:
+
+  .:
+    dependencies:
+      '@meitheal/manifest':
+        specifier: file:.platform/packs/meitheal-manifest-0.0.0.tgz
+        version: file:.platform/packs/meitheal-manifest-0.0.0.tgz
+    devDependencies:
+      typescript:
+        specifier: ^5.9.3
+        version: 5.9.3
+
+packages:
+
+  '@meitheal/contracts@file:.platform/packs/meitheal-contracts-0.0.0.tgz':
+    resolution: {integrity: sha512-RaVomxaFc+gg/fsEgrFjgWGmZVxl8Rl7SX+TWMOKccIgRf4QI0HiTsMGz39fZQXE4sHgPbtdQ70uXPJ8w5nWbQ==, tarball: file:.platform/packs/meitheal-contracts-0.0.0.tgz}
+    version: 0.0.0
+
+  '@meitheal/manifest@file:.platform/packs/meitheal-manifest-0.0.0.tgz':
+    resolution: {integrity: sha512-N+UM9Bxxi5jW7oXnFU0vmM5ni20TkzoG5QKAnO4t7hONooQaohDlPyZtbG8ex88e3OU8xOeIasa/UHGRv+87Gw==, tarball: file:.platform/packs/meitheal-manifest-0.0.0.tgz}
+    version: 0.0.0
+
+  '@meitheal/policy@file:.platform/packs/meitheal-policy-0.0.0.tgz':
+    resolution: {integrity: sha512-e2yoCPzd4hlMRXElRRPyk+KX0o7/FDAJOQQ0OWuzrUp4Sp6GOJ40tSWS/DxXBZm48GAzWGybq5og/TSH0goqGw==, tarball: file:.platform/packs/meitheal-policy-0.0.0.tgz}
+    version: 0.0.0
+
+  '@meitheal/schema@file:.platform/packs/meitheal-schema-0.0.0.tgz':
+    resolution: {integrity: sha512-hK8/6JRCyn+Fe3rwXumfLOgJVUdcXjrNLizx+lL0Rx3pnGQM5zQ7n6siTTw2/PsH8Kl0xEAReD1vcxpgvhjYYw==, tarball: file:.platform/packs/meitheal-schema-0.0.0.tgz}
+    version: 0.0.0
+
+  '@meitheal/ui-protocol@file:.platform/packs/meitheal-ui-protocol-0.0.0.tgz':
+    resolution: {integrity: sha512-mz4mhyFvIVmiEbl9TFdgQmgzZ2Hs0INuWLoPki9bRUoEZr/woX2jeEcNqNK5/wpj5LZneJUyDT4zHXOagKx0xg==, tarball: file:.platform/packs/meitheal-ui-protocol-0.0.0.tgz}
+    version: 0.0.0
+
+  '@meitheal/workflows@file:.platform/packs/meitheal-workflows-0.0.0.tgz':
+    resolution: {integrity: sha512-GFfQumf9kncjajfhvXhtSeTqSyUxdHm+zc+woxHxoBc9N6+uIeTAktf9nCb3zcQp6aLXBma5n54h+o6bwrbDng==, tarball: file:.platform/packs/meitheal-workflows-0.0.0.tgz}
+    version: 0.0.0
+
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
+    engines: {node: '>=10'}
+    hasBin: true
+
+  typescript@5.9.3:
+    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
+    engines: {node: '>=14.17'}
+    hasBin: true
+
+  zod@4.6.7:
+    resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
+
+snapshots:
+
+  '@meitheal/contracts@file:.platform/packs/meitheal-contracts-0.0.0.tgz':
+    dependencies:
+      semver: 7.8.6
+      zod: 4.6.7
+
+  '@meitheal/manifest@file:.platform/packs/meitheal-manifest-0.0.0.tgz':
+    dependencies:
+      '@meitheal/contracts': file:.platform/packs/meitheal-contracts-0.0.0.tgz
+      '@meitheal/policy': file:.platform/packs/meitheal-policy-0.0.0.tgz
+      '@meitheal/schema': file:.platform/packs/meitheal-schema-0.0.0.tgz
+      '@meitheal/ui-protocol': file:.platform/packs/meitheal-ui-protocol-0.0.0.tgz
+      '@meitheal/workflows': file:.platform/packs/meitheal-workflows-0.0.0.tgz
+      zod: 4.6.7
+
+  '@meitheal/policy@file:.platform/packs/meitheal-policy-0.0.0.tgz':
+    dependencies:
+      '@meitheal/contracts': file:.platform/packs/meitheal-contracts-0.0.0.tgz
+      zod: 4.6.7
+
+  '@meitheal/schema@file:.platform/packs/meitheal-schema-0.0.0.tgz':
+    dependencies:
+      '@meitheal/contracts': file:.platform/packs/meitheal-contracts-0.0.0.tgz
+      zod: 4.6.7
+
+  '@meitheal/ui-protocol@file:.platform/packs/meitheal-ui-protocol-0.0.0.tgz':
+    dependencies:
+      '@meitheal/contracts': file:.platform/packs/meitheal-contracts-0.0.0.tgz
+      zod: 4.6.7
+
+  '@meitheal/workflows@file:.platform/packs/meitheal-workflows-0.0.0.tgz':
+    dependencies:
+      '@meitheal/contracts': file:.platform/packs/meitheal-contracts-0.0.0.tgz
+      zod: 4.6.7
+
+  semver@7.8.6: {}
+
+  typescript@5.9.3: {}
+
+  zod@4.6.7: {}

@@ -1,0 +1,31 @@
+{
+  "name": "my-meitheal-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.16.0 <25" },
+  "scripts": {
+    "bootstrap": "node scripts/fetch-sdk-packs.mjs",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@meitheal/manifest": "file:./.platform/packs/meitheal-manifest-0.0.0.tgz"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "@meitheal/contracts": "file:./.platform/packs/meitheal-contracts-0.0.0.tgz",
+      "@meitheal/guest": "file:./.platform/packs/meitheal-guest-0.0.0.tgz",
+      "@meitheal/manifest": "file:./.platform/packs/meitheal-manifest-0.0.0.tgz",
+      "@meitheal/policy": "file:./.platform/packs/meitheal-policy-0.0.0.tgz",
+      "@meitheal/schema": "file:./.platform/packs/meitheal-schema-0.0.0.tgz",
+      "@meitheal/sdk": "file:./.platform/packs/meitheal-sdk-0.0.0.tgz",
+      "@meitheal/ui": "file:./.platform/packs/meitheal-ui-0.0.0.tgz",
+      "@meitheal/ui-protocol": "file:./.platform/packs/meitheal-ui-protocol-0.0.0.tgz",
+      "@meitheal/workflows": "file:./.platform/packs/meitheal-workflows-0.0.0.tgz"
+    }
+  },
+  "packageManager": "pnpm@9.15.0"
+}

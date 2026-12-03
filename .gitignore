@@ -1,0 +1,5 @@
+node_modules/
+dist/
+generated/
+.platform/
+!.platform/packs/.gitkeep
